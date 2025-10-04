@@ -1,5 +1,6 @@
 # PromptHub
 
+## Summary
 AI-powered summarization platform — write notes, get concise summaries, and view or edit them via a modern React UI.
 
 ---
