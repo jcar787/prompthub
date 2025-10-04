@@ -11,7 +11,7 @@
     "target": "esnext",
     "moduleResolution": "Node",
     "esModuleInterop": true,
-    "allowImportingTsExtensions": true,
+    "allowImportingTsExtensions": false,
     "resolveJsonModule": true,
      "types": ["node"],
 

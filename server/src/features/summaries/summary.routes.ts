@@ -1,7 +1,7 @@
 import { Router } from "express";
 import { db } from "../../lib/db";
 import { summaries } from "./summary.model";
-import { generateSummary } from "./summary.service.ts";
+import { generateSummary } from "./summary.service";
 import { eq } from "drizzle-orm";
 
 const router = Router()

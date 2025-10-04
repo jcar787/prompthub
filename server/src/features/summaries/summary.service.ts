@@ -28,7 +28,9 @@ export async function generateSummary(text: string): Promise<LLMParsedSummary> {
         temperature: 0
     })
 
-    const content = response.choices[0].message?.content ?? "{}";
+    const firstChoice = response.choices && response.choices.length > 0 ? response.choices[0] : undefined;
+    const content = firstChoice?.message?.content ?? "{}";
+
 
     try {
         return JSON.parse(content)
